@@ -1,2 +1,2 @@
 # Qualite-Dev-Design-Patterns
-Desing Patterns: Strategie et Objet Composant
+Desing Patterns: Strategie et Objet Composite
